@@ -4,7 +4,7 @@
 (() => {
   const KEY = 'folio-theme';
   const system = window.matchMedia('(prefers-color-scheme: dark)');
-  const COLORS = { light: '#f6f3ec', dark: '#101118' };
+  const COLORS = { light: '#f3f6fa', dark: '#101927' };
 
   const saved = () => {
     try {

@@ -1,13 +1,13 @@
 {
-  "name": "Folio",
-  "short_name": "Folio",
+  "name": "글마루",
+  "short_name": "글마루",
   "description": "한글, 엑셀, 워드, 파워포인트, PDF를 광고 없이 바로 여는 문서 뷰어. 스캔, 서명, 양식, 글자 인식까지.",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#4338ca",
-  "theme_color": "#f6f3ec",
+  "background_color": "#18294b",
+  "theme_color": "#f3f6fa",
   "icons": [
     {
       "src": "icon-192.png",
